@@ -1,6 +1,6 @@
 {
- "name": "Planner 2027",
- "short_name": "Planner 2027",
+ "name": "Planer 2027",
+ "short_name": "Planer 2027",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
@@ -17,5 +17,6 @@
    "sizes": "512x512",
    "type": "image/png"
   }
- ]
+ ],
+ "lang": "de"
 }
